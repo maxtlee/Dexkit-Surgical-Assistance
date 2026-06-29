@@ -13,7 +13,7 @@
 # profile_velocity controls movement speed (lower = slower).
 
 config:
-  port: /dev/ttyACM0
+  port: COM5 #/dev/ttyACM0
   baud_rate: 2000000
   protocol_version: 2.0
   profile_velocity: 100       # applied to all motors on init

@@ -140,7 +140,8 @@ class GripperController:
 
         cfg, poses = _load_gripper_config(poses_file)
 
-        port      = cfg.get("port", "/dev/ttyACM0")
+        #port      = cfg.get("port", "/dev/ttyACM0")
+        port      = cfg.get("port", "COM5")
         baud      = int(cfg.get("baud_rate", 2_000_000))
         protocol  = float(cfg.get("protocol_version", 2.0))
         prof_vel  = int(cfg.get("profile_velocity", 100))
