@@ -1,0 +1,46 @@
+config:
+  baud_rate: 2000000
+  port: COM5
+  profile_velocity: 100
+  protocol_version: 2.0
+poses:
+  close290:
+    motor_degrees:
+      IndexFlexion: 286.78
+      MiddleFlexion: 288.31
+      PinkyFlexion: 288.31
+      RingFlexion: 286.78
+      ThumbAdduction: 289.83
+      ThumbFlexion: 123.56
+  close300:
+    motor_degrees:
+      IndexFlexion: 306.61
+      MiddleFlexion: 309.66
+      PinkyFlexion: 312.71
+      RingFlexion: 309.66
+      ThumbAdduction: 309.66
+      ThumbFlexion: 305.08
+  close300v02:
+    motor_degrees:
+      IndexFlexion: 306.61
+      MiddleFlexion: 306.61
+      PinkyFlexion: 288.31
+      RingFlexion: 308.14
+      ThumbAdduction: 306.61
+      ThumbFlexion: 308.14
+  open:
+    motor_degrees:
+      IndexFlexion: 0.0
+      MiddleFlexion: 0.0
+      PinkyFlexion: 0.0
+      RingFlexion: 0.0
+      ThumbAdduction: 0.0
+      ThumbFlexion: 0.0
+  test:
+    motor_degrees:
+      IndexFlexion: 18.37
+      MiddleFlexion: 94.92
+      PinkyFlexion: 187.63
+      RingFlexion: 107.75
+      ThumbAdduction: 19.25
+      ThumbFlexion: 19.95

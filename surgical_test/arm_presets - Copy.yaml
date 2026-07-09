@@ -1,0 +1,81 @@
+presets:
+  home:
+    joints:
+    - 33.465777
+    - -89.059987
+    - 289.576193
+    - 32.369021
+    - -70.267372
+    - 70.224801
+    - -6.77557
+  extend:
+    joints:
+    - 128.006449
+    - -91.903404
+    - 273.089561
+    - 85.000352
+    - -195.590946
+    - 71.404235
+    - -17.63163
+  engage:
+    joints:
+    - 127.330473
+    - -98.618126
+    - 272.724186
+    - 85.163358
+    - -196.952122
+    - 71.426179
+    - -20.739353
+  retract:
+    joints:
+    - 117.493819
+    - -102.866837
+    - 273.037823
+    - 85.458489
+    - -174.418036
+    - 71.62385
+    - -20.736718
+transitions:
+  home:
+  - from: engage
+    speed: 20
+  - from: extend
+    speed: 60
+  - from: retract
+    speed: 20
+  - from: unknown
+    speed: 20
+  extend:
+  - from: engage
+    speed: 10
+  - from: home
+    speed: 60
+  engage:
+  - from: extend
+    speed: 10
+  - from: retract
+    speed: 10
+  retract:
+  - from: engage
+    speed: 10
+override:
+  position_radii_mm:
+    home: 500.0
+    extend: 50.0
+    engage: 50.0
+    retract: 50.0
+  joint_tolerance_deg:
+    home: 60.0
+    extend: 45.0
+    engage: 45.0
+    retract: 45.0
+demo:
+  order:
+  - home
+  - extend
+  - engage
+  - retract
+  pause_at_retract_s: 6.7
+  pause_at_home_s: 16.7
+editor:
+  test_move_speed: 10
