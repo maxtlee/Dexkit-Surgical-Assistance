@@ -14,3 +14,6 @@ venv/
 venv311/
 __pycache__/
 *.pyc
+
+# Source video for docs/demo.gif — the GIF is committed, the raw capture is not
+Demo Video.mp4
